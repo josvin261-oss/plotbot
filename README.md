@@ -9,7 +9,3 @@ Using it is pretty straightforward once it's built. You mount the frame somewher
 
 The reason I built this in the first place is honestly just that I've never been great at keeping up with writing notes and assignments by hand, so I figured I'd offload that to a machine instead.
 
-There's no custom PCB in this build — it's an Arduino Uno paired with a CNC shield, and the wiring diagram in the images folder shows exactly how everything connects.but everything eldse is hand made!!!!
-
-
-
