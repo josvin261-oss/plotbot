@@ -1,0 +1,39 @@
+; PlotBot GRBL 1.1 starting settings (UNTESTED - tune after build)
+; Assumes: NEMA 17 (200 steps/rev), TMC2208 at 1/16 microstepping,
+; GT2 belt with 20-tooth pulley (2 mm pitch) -> 200*16 / (20*2) = 80 steps/mm
+; Send these lines one by one in a serial terminal at 115200 baud.
+
+$0=10      ; step pulse, microseconds
+$1=25      ; step idle delay, ms
+$2=0       ; step port invert mask
+$3=0       ; direction port invert mask (flip bits if an axis moves backwards)
+$4=0       ; step enable invert
+$5=0       ; limit pins invert (switches wired normally-open to GND)
+$6=0       ; probe pin invert
+$10=1      ; status report options
+$11=0.010  ; junction deviation, mm
+$12=0.002  ; arc tolerance, mm
+$13=0      ; report in mm
+$20=0      ; soft limits (enable AFTER homing works and $130/$131 are set)
+$21=1      ; hard limits on
+$22=1      ; homing cycle on
+$23=0      ; homing direction invert mask (TODO: set so axes home toward switches)
+$24=25     ; homing feed, mm/min
+$25=500    ; homing seek, mm/min
+$26=250    ; homing debounce, ms
+$27=2      ; homing pull-off, mm
+$30=1000   ; max spindle speed (used as servo PWM scale)
+$31=0      ; min spindle speed
+$32=0      ; laser mode off
+$100=80    ; X steps/mm
+$101=80    ; Y steps/mm
+$102=80    ; Z steps/mm (unused)
+$110=3000  ; X max rate, mm/min
+$111=3000  ; Y max rate, mm/min
+$112=500   ; Z max rate (unused)
+$120=200   ; X acceleration, mm/s^2
+$121=200   ; Y acceleration, mm/s^2
+$122=10    ; Z acceleration (unused)
+$130=200   ; X max travel, mm (TODO: set to measured travel)
+$131=250   ; Y max travel, mm (TODO: set to measured travel)
+$132=1     ; Z max travel (unused)

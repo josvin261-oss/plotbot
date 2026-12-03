@@ -1,0 +1,5 @@
+# CAD source and STEP status
+
+There is one STEP export in step/ for each STL in stl/, including the updated electronics housing lid. Triangle faces have been stitched into shells, with valid closed solid bodies retained where the source mesh supports them. Geometry remains faceted because it was reconstructed from STL triangles; the original sketches and feature history are not recovered.
+
+The native editable CAD assembly was not found in the available project archives or prior lid output. Add the original assembly (.f3d, .FCStd, or an Onshape link) to complete the native-source handoff.

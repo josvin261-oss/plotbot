@@ -1,0 +1,27 @@
+# PlotBot project package
+
+This package gathers the PlotBot project files with the nine supplied STL parts and the updated electronics housing lid we made. It includes the firmware, GRBL configuration, wiring image, BOM, assembly notes, and STEP exports.
+
+## CAD files
+
+- `cad/stl/` contains the nine supplied parts plus `ElectronicsHousing-Lid.STL` (the updated HackClub lid).
+- `cad/step/` contains a matching STEP file for each STL part.
+- The STEP exports contain stitched shells, with closed solid bodies retained where the source mesh supports them. The geometry remains faceted because it comes from STL triangles; the original sketches and feature history are not recovered.
+- The original native CAD assembly (`.f3d`, `.FCStd`, or Onshape link) was not present in the available files. See `cad/CAD-SOURCE-STATUS.md`.
+
+## Included project files
+
+- `cad/stl/` — 10 STL parts, including the updated lid
+- `cad/step/` — 10 faceted STEP surface exports, one per STL
+- `firmware/` — Arduino sketch and GRBL/Inkscape setup notes
+- `images/` — wiring/schematic image from the existing bundle
+- `docs/` — assembly notes and submission checklist
+- `bomexact.csv` — project BOM from the existing bundle
+
+## Lid note
+
+The supplied `ElectronicsHousing.STL` is paired with the updated `ElectronicsHousing-Lid.STL` we made on December 2, 2026. The lid was copied from the earlier project output and renamed to the assembly's standard part filename.
+
+## Status
+
+This is a design handoff assembled from the available project files. Review fit and hardware compatibility before printing or assembly; no physical build or fit test is claimed here.
